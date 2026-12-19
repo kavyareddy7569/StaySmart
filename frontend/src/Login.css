@@ -1,0 +1,169 @@
+/* StaySmart - Luxury Login & Signup Theme */
+
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e9e2d3, #f8f5ed);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  position: relative;
+  font-family: Arial, sans-serif;
+}
+
+.back-btn {
+  position: absolute;
+  top: 25px;
+  left: 30px;
+  background: transparent;
+  border: none;
+  color: #183d35;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 460px;
+  background: #fffdf8;
+  padding: 38px;
+  border-radius: 18px;
+  border: 1px solid #e5dcc9;
+  box-shadow: 0 15px 45px rgba(24, 61, 53, 0.13);
+}
+
+.login-card > h1 {
+  text-align: center;
+  color: #183d35;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #777064;
+  margin: 12px 0 28px;
+  line-height: 1.6;
+}
+
+.login-card h2 {
+  font-size: 21px;
+  margin: 22px 0 16px;
+  color: #183d35;
+  text-align: center;
+}
+
+.role-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.role-buttons button {
+  flex: 1;
+  padding: 14px 10px;
+  border: 1px solid #d8cfbd;
+  border-radius: 9px;
+  background: #f8f5ed;
+  color: #183d35;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.role-buttons button:hover {
+  border-color: #183d35;
+}
+
+.role-buttons button.active {
+  background: #183d35;
+  color: white;
+  border-color: #183d35;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-card label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #344c43;
+}
+
+.login-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #d8cfbd;
+  border-radius: 9px;
+  font-size: 15px;
+  background: #ffffff;
+  color: #26352f;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #183d35;
+  box-shadow: 0 0 0 3px rgba(24, 61, 53, 0.1);
+}
+
+.submit-btn {
+  margin-top: 15px;
+  padding: 15px;
+  background: #183d35;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #285b4b;
+  transform: translateY(-2px);
+}
+
+.switch-text {
+  text-align: center;
+  margin-top: 22px;
+  color: #777064;
+}
+
+.switch-text button {
+  background: none;
+  border: none;
+  color: #183d35;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.admin-note {
+  text-align: center;
+  color: #777064;
+  font-size: 13px;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 20px;
+  }
+
+  .login-card > h1 {
+    font-size: 28px;
+  }
+
+  .back-btn {
+    left: 15px;
+    top: 15px;
+  }
+}
