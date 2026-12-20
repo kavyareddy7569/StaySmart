@@ -11,7 +11,11 @@ const app = express();
 
 // Middleware
 app.use(cors({
-    origin: 'http://localhost:5173'
+    origin: [
+        'http://localhost:5173',
+        'https://stay-smart-two.vercel.app',
+        'https://stay-smart-git-main-staysmart1.vercel.app'
+    ]
 }));
 
 app.use(express.json());
