@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef } from 'react';
+ import { useEffect, useState, useRef } from 'react';
 import './App.css';
 import 'leaflet/dist/leaflet.css';
 
@@ -14,7 +14,7 @@ import {
 import { Viewer } from '@photo-sphere-viewer/core';
 import '@photo-sphere-viewer/core/index.css';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://staysmart-backend-i3sr.onrender.com/api';
 
 // Convert YouTube links into embeddable links.
 function getVideoEmbedUrl(url) {
@@ -378,11 +378,13 @@ function App() {
     let viewer;
 
     try {
-      viewer = new Viewer({
-        container: tourContainerRef.current,
-        panorama: selectedHostel.tour_url,
-        navbar: ['zoom', 'move', 'fullscreen']
-      });
+      console.log("Selected hostel tour URL:", selectedHostel.tour_url);
+
+viewer = new Viewer({
+  container: viewerRef.current,
+  panorama: selectedHostel.tour_url,
+  navbar: ['zoom', 'move', 'fullscreen']
+});
     } catch (error) {
       console.error('Virtual tour error:', error);
       setMessage('Unable to load the virtual tour.');
